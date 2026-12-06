@@ -74,6 +74,10 @@ eleventyComputed:
       {%- if v.asinShared or not v.asin %}
       <p class="pdp__note" style="margin-top:12px">Amazonのページで、カラー「{{ v.ja }}」とサイズをお選びください。</p>
       {%- endif %}
+      <a class="line-cta line-cta--small" href="{{ site.line.url }}" target="_blank" rel="noopener">
+        <span class="line-cta__icon">{%- set s = { id: 'line' } %}{% include "partials/sns-icon.njk" %}</span>
+        <span><strong>サイズ・カラーのご相談はLINEで</strong><small>友だち追加で気軽にメッセージ</small></span>
+      </a>
       <p style="margin-top:16px;text-align:center"><a class="link-arrow" href="/guide/">サイズの選び方</a></p>
 
       <ul class="assurances">

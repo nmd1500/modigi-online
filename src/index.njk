@@ -240,7 +240,7 @@ cards:
         <span class="sns-card__name">{{ s.name }}</span>
         <span class="sns-card__handle">{{ s.handle }}</span>
         <span class="sns-card__text">{{ s.ja }}</span>
-        <span class="sns-card__cta">{% if s.id == 'youtube' %}チャンネル登録{% else %}フォローする{% endif %}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
+        <span class="sns-card__cta">{% if s.id == 'youtube' %}チャンネル登録{% elif s.id == 'line' %}友だち追加{% else %}フォローする{% endif %}<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></span>
       </a>
       {%- endfor %}
     </div>

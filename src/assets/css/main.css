@@ -865,3 +865,29 @@ body { background: var(--ivory); background-image: none; color: var(--ink-2); }
 .field input:focus, .field select:focus, .field textarea:focus { background: #fff; }
 .alert { background: #fbeae6; color: #7a2a1d; border-color: #e0a99c; }
 .masthead__logo .logo-mark { filter: none; }
+
+/* LINE */
+:root { --line-green: #06c755; }
+.sns__grid { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 1180px) { .sns__grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .sns__grid { grid-template-columns: 1fr; } }
+.sns-card--line .sns-card__icon { background: var(--line-green); color: #fff; }
+.sns-card--line .sns-card__cta { color: #04a346; }
+.line-float {
+  position: fixed; right: clamp(14px, 2vw, 28px); bottom: clamp(14px, 2vw, 28px); z-index: 60;
+  display: inline-flex; align-items: center; gap: 10px; height: 56px; padding: 0 22px 0 14px; border-radius: 999px;
+  background: var(--line-green); color: #fff; font-family: var(--f-body); font-weight: 500; font-size: 15px; letter-spacing: .06em;
+  box-shadow: 0 12px 28px -10px rgba(0,0,0,.65); transition: transform .4s var(--ease), box-shadow .4s;
+}
+.line-float:hover { transform: translateY(-3px); box-shadow: 0 18px 34px -12px rgba(0,0,0,.75); }
+.line-float svg { width: 30px; height: 30px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+@media (max-width: 640px) { .line-float span { display: none; } .line-float { padding: 0; width: 56px; justify-content: center; } }
+.line-cta { display: flex; align-items: center; gap: 16px; margin-top: 36px; padding: 18px 22px; border: 1px solid rgba(6,199,85,.45); background: rgba(6,199,85,.08); transition: background .3s, border-color .3s; }
+.line-cta:hover { background: rgba(6,199,85,.16); border-color: var(--line-green); }
+.line-cta__icon { flex: none; display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--line-green); color: #fff; }
+.line-cta__icon svg { width: 28px; height: 28px; fill: none; stroke: currentColor; stroke-width: 1.6; }
+.line-cta strong { display: block; color: var(--ink); font-weight: 500; }
+.line-cta small { display: block; font-size: 13px; color: var(--ink-3); }
+.line-cta--small { margin-top: 16px; padding: 12px 16px; }
+.line-cta--small .line-cta__icon { width: 40px; height: 40px; }
+.line-cta--small .line-cta__icon svg { width: 24px; height: 24px; }

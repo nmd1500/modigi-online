@@ -45,6 +45,9 @@
     {{ content | safe }}
   </main>
   {% include "partials/footer.njk" %}
+  <a class="line-float" href="{{ site.line.url }}" target="_blank" rel="noopener" aria-label="LINEで相談する（友だち追加）">
+    {%- set s = { id: 'line' } %}{% include "partials/sns-icon.njk" %}<span>LINEで相談</span>
+  </a>
   <script src="/assets/js/main.js?v={{ build }}" defer></script>
 </body>
 </html>
